@@ -19,8 +19,7 @@
   <img alt="Slurm" src="https://img.shields.io/badge/Slurm-2C3E50?style=flat-square">
   <img src="https://img.shields.io/badge/SQuAD-00599C?style=flat-square">
 <img src="https://img.shields.io/badge/HotpotQA-E65100?style=flat-square">
-<img src="https://img.shields.io/badge/Multi--Hop_QA-189FDD?style=flat-square">
-<img src="https://img.shields.io/badge/Question_Answering-00897B?style=flat-square">
+<img src="https://img.shields.io/badge/SQuAD-00599C?style=flat-square">
 </p>
 
 **Team:** Rana Shoaaib Mehmood, Rizwan Ahasan Pathan, Danin Namiranian, Quang Ngo, Gideon Nazarian, Behzad Rezvani  
