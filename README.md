@@ -53,7 +53,7 @@ The final report describes BGE-small-en-v1.5 embeddings, hybrid vector weight 0.
 ## Planner Training (Final Report)
 
 <p align="center">
-  <img src="images/slm-fine-tuning-pipeline.png" alt="Outcome-supervised QLoRA planner training" width="100%">
+  <img src="images/slm-fine-tuning-pipeline.png" alt="Outcome-supervised QLoRA planner training" width="90%">
 </p>
 
 - Teacher-generated ONCE and SPLIT plans for 1,000 questions; execute both and select SPLIT only for a mean Recall@1–7 gain of at least 0.1.
