@@ -14,12 +14,11 @@
   <img alt="Sentence Transformers" src="https://img.shields.io/badge/Sentence_Transformers-E25A1C?style=flat-square">
   <img alt="Apache Parquet" src="https://img.shields.io/badge/Apache_Parquet-1685B5?style=flat-square&logo=apacheparquet&logoColor=white">
   <img alt="NLP" src="https://img.shields.io/badge/NLP-00796B?style=flat-square">
-  <img alt="Multi-Hop QA" src="https://img.shields.io/badge/Multi--Hop_QA-189FDD?style=flat-square">
+  <img src="https://img.shields.io/badge/Query_Decomposition-189FDD?style=flat-square">
   <img alt="CUDA" src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white">
   <img alt="Slurm" src="https://img.shields.io/badge/Slurm-2C3E50?style=flat-square">
   <img src="https://img.shields.io/badge/SQuAD-00599C?style=flat-square">
 <img src="https://img.shields.io/badge/HotpotQA-E65100?style=flat-square">
-<img src="https://img.shields.io/badge/SQuAD-00599C?style=flat-square">
 </p>
 
 **Team:** Rana Shoaaib Mehmood, Rizwan Ahasan Pathan, Danin Namiranian, Quang Ngo, Gideon Nazarian, Behzad Rezvani  
