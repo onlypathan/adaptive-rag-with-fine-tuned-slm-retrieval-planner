@@ -1,0 +1,1 @@
+Design previews: experimental-results.png has an incorrect Answer F1 axis; retrieval-cost-quality.png labels adaptive cost as 28.3 instead of 38.3; adaptive-rag-pipeline.png depicts an unsupported feedback loop instead of conditional rewriting after reranking. Use original programmatic figures for publication. Fine-tuning illustration is a conceptual preview.
