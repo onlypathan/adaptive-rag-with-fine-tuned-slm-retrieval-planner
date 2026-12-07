@@ -84,7 +84,7 @@ Final report, Table 2 (500 held-out questions; metrics conditional on successful
 ### Computational Efficiency
 
 <p align="center">
-  <img src="images/retrieval-cost-quality.png" alt="Recall versus reranking work" width="70%">
+  <img src="images/retrieval-cost-quality.png" alt="Recall versus reranking work" width="80%">
 </p>
 
 
