@@ -21,6 +21,7 @@
 <img src="https://img.shields.io/badge/HotpotQA-E65100?style=flat-square">
 </p>
 
+**Project Lead:** Rizwan Ahasan Pathan  
 **Team:** Rana Shoaaib Mehmood, Rizwan Ahasan Pathan, Danin Namiranian, Quang Ngo, Gideon Nazarian, Behzad Rezvani  
 **Affiliation:** University of Southern California (USC) · CSCI 544 Applied Natural Language Processing  
 **Project Type:** Applied NLP · Generative AI · Information Retrieval  
