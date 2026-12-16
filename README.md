@@ -22,7 +22,7 @@
 </p>
 
 **Project Lead:** Rizwan Ahasan Pathan  
-**Team:** Rana Shoaaib Mehmood, Rizwan Ahasan Pathan, Danin Namiranian, Quang Ngo, Gideon Nazarian, Behzad Rezvani  
+**Team:** Rizwan Ahasan Pathan, Rana Shoaaib Mehmood, Danin Namiranian, Quang Ngo, Gideon Nazarian, Behzad Rezvani  
 **Affiliation:** University of Southern California (USC) · CSCI 544 Applied Natural Language Processing  
 **Project Type:** Applied NLP · Generative AI · Information Retrieval  
 **Focus Areas:** Adaptive RAG, Parameter-Efficient Fine-Tuning, Hybrid Search, Query Decomposition, Retrieval Evaluation  
